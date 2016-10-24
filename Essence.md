@@ -12,11 +12,11 @@ Current instance create special for initial write method and read-only data cont
 ## Native
 
 * ``__construct($shared = null)`` - create container with ``$shared`` data;
-* ``static init($shared = null)`` - factory method if __construct;
+* ``static factory($shared = null)`` - factory method if __construct;
 
 ## Example
 ```
-$person = \Panda\Essence\Readable::init([
+$person = \Panda\Essence\Readable::factory([
     'name' => 'foo',
     'age'  => -1
 ]);
