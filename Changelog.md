@@ -57,3 +57,8 @@ Create alias for redirect 'goto'.
 
 Change $this->{json, xml, text, html} to $this->response({json, xml, text, html}, []);
 Methods $this->json(), $this->xml(), $this->text(), $this->html() removed.
+
+@2016-12-15. Form controller
+
+Rename 'requested' to 'apply' method. 
+
