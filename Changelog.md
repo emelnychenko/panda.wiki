@@ -17,3 +17,27 @@ return $this->next(); # this
 
 return; # void
 ```
+
+@. Migrate database
+
+Change methods 'one_query' to 'one' and 'by_query' to 'by'. 
+
+```
+static::one('query', function($q, $this) {
+    //
+});
+
+static::by('query', function($q, $this) {
+    //
+});
+```
+
+Change property $adapter to $driver.
+
+Select methods exhange with select($state, callable $call);
+
+```
+(new static)->select('one', function($q) {});
+(new static)->select('count', function($q) {});
+
+```
