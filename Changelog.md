@@ -42,3 +42,11 @@ Select methods exhange with select($state, callable $call);
 ```
 
 Change config association from 'adapter' to 'driver'
+
+Remove 'Class::factory()' static method. User '(new static)'
+
+```
+(new static)->query(function() {
+    //
+});
+```
