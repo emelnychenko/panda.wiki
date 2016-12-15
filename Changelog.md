@@ -18,7 +18,7 @@ return $this->next(); # this
 return; # void
 ```
 
-@. Migrate database
+@2016-12-15. Migrate database
 
 Change methods 'one_query' to 'one' and 'by_query' to 'by'. 
 
