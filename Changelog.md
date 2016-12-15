@@ -50,3 +50,10 @@ Remove 'Class::factory()' static method. User '(new static)'
     //
 });
 ```
+
+@2016-12-15. Migrate controller
+
+Create alias for redirect 'goto'. 
+
+Change $this->{json, xml, text, html} to $this->response({json, xml, text, html}, []);
+Methods $this->json(), $this->xml(), $this->text(), $this->html() removed.
