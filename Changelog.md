@@ -39,5 +39,6 @@ Select methods exhange with select($state, callable $call);
 ```
 (new static)->select('one', function($q) {});
 (new static)->select('count', function($q) {});
-
 ```
+
+Change config association from 'adapter' to 'driver'
