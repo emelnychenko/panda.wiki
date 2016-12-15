@@ -9,3 +9,11 @@ $router->aspect('my.aspect', Aspect::class);
 
 $router->group(['aspect' => 'my.aspect']);
 ```
+
+Change skip route functionality. Replace 'return $this->next();' 'return;'
+
+```
+return $this->next(); # this
+
+return; # void
+```
